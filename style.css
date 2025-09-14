@@ -1,0 +1,48 @@
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing:border-box;
+}
+.header{
+    border:2px solid red;
+    background-color: rgb(236, 18, 18);
+    display:flex;
+    justify-content: space-around;
+}
+.header-2{
+        display:block;
+        background-color: darkblue;
+}
+
+img{
+    width:100px;
+    height:70px;
+    background-color: red;
+    }
+p{
+    padding:25px;
+    color:white;
+}
+.icon{
+    display:none;
+    font-size:3rem;
+}
+.check{
+    display:none;
+}
+@media screen and (width <= 600px){
+    .icon{
+        display:block;
+        
+    }
+    .header{
+        display:none;
+    }
+    
+    #menu:checked~.header{
+        display: block;
+    }
+    img{
+        display:none;
+    }
+}
